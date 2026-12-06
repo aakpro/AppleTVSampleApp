@@ -70,21 +70,18 @@ The project is organized into multiple Swift packages following clean architectu
 
 ## Phase Status
 
-- ⚙️ Phase 01: Setup and Configuration (Complete)
-- ⚙️ Phase 02: Basic Domain, API, and Error Handling (Complete)  
-- ⚙️ Phase 03: Data Layer with Pagination (Complete)
-- 🔧 Phase 03b: Stabilization (Complete)
-- 📺 Phase 04: Movie Discovery UI (`SampleTVUI`, `SampleTVDiscovery`) (In Progress)
-- 📺 Phase 05: Search and Categories UI (`SampleTVSearch`, `SampleTVDiscovery`) (In Progress)
-- 📺 Phase 06: Profile Management UI (`SampleTVProfile`) (In Progress)
-- 📺 Phase 07: Authentication UI (`SampleTVAuth`) (In Progress)
-- 📺 Phase 08: Playback UI and Player (`SampleTVPlayer`) (In Progress)
-- 📺 Phase 09: Settings, Preferences, and Watchlist Features (In Progress)
-- 📺 Phase 10: Trailer and Metadata Handling (In Progress)
-- 📺 Phase 11: Continue Watching and Progress Tracking (In Progress)
-- 📺 Phase 12: Multi-profile Support (In Progress)
-- 📺 Phase 13: Dark Mode, Customization, and Themes (In Progress)
-- ⚙️ Phase 14: App Composition and Refactoring (Complete)
+All 22 phases (20 numbered plus stabilization phases 3b and 7b) are complete. The latest release is `v2.2.0`. [`Docs/PROJECT_STRUCTURE.md`](Docs/PROJECT_STRUCTURE.md) has the full table with links to each phase guide, and [`CHANGELOG.md`](CHANGELOG.md) has the release notes.
+
+| Phases | Scope | Release |
+|--------|-------|---------|
+| 1 | Foundation: Swift 6, CI, DI skeleton | `v0.1.0` |
+| 2, 3, 3b | Domain (`SampleTVDomain`), TMDB API (`SampleTVAPI`), stabilization and package linking | |
+| 4–6 | Discovery (`SampleTVUI`, `SampleTVDiscovery`), Search (`SampleTVSearch`), Player (`SampleTVPlayer`) | |
+| 7, 7b | Continue Watching (`SampleTVPlaybackProgress`) and stabilization | |
+| 8–12 | Authentication (`SampleTVAuth`), Profile (`SampleTVProfile`), Categories, Trailers & Playback, Watchlist | `v2.0.0` |
+| 13–14 | Clean-architecture refactoring: `SampleTVPersistence` extracted, thin views, `Combine` removed | |
+| 15–19 | Playback & data polish, design system, Discover/Search chrome, Details/Auth/Profile polish, visual QA | `v2.1.0` |
+| 20 | TV show season and episode selection | `v2.2.0` |
 
 ## Contributing
 
